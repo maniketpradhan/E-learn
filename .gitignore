@@ -1,0 +1,7 @@
+my-app/node_modules/
+backend/node_modules/
+
+backend/.env
+
+my-app/dist/
+my-app/build/
